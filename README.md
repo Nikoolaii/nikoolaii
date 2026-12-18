@@ -13,7 +13,7 @@
 
 **Master's Degree in Web Development**  
 ESGI, Lille, France  
-2024 - Now
+2024 - 2026
 
 **Bachelor's Degree in Web Development**  
 ESGI, Lille, France  
